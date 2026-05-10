@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Class Mage License - Frieren Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:italic,wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+        }
+
+        /* Styling Video Background */
+        #video-bg {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            z-index: -2;
+            /* Di paling belakang */
+            object-fit: cover;
+        }
+
+        /* Overlay Gelap agar form tetap terbaca */
+        .video-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            /* Kegelapan 50% */
+            z-index: -1;
+        }
+
+        body {
+            font-family: 'Lora', serif;
+            margin: 0;
+        }
+
+        .font-magic {
+            font-family: 'Cinzel', serif;
+        }
+
+        .mage-card-glow {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+            transition: all 0.5s ease;
+        }
+
+        .mage-card-glow:hover {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.6);
+            transform: translateY(-5px);
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .magic-pattern {
+            background-image: url('https://www.transparenttextures.com/patterns/sacred-geometry.png');
+            opacity: 0.05;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen py-10 px-4 flex flex-col items-center justify-center">
+
+    <video autoplay muted loop id="video-bg">
+        <source src="Picture/ssstik.io_@bra1nooo_1778418250348.mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <div id="capture-area" class="relative p-4">
+        <div id="id-card"
+            class="mage-card-glow bg-[#fffdf5] w-full max-w-[450px] rounded-lg overflow-hidden border-[6px] border-double border-[#d4af37] flex flex-col relative">
+            <div class="magic-pattern absolute inset-0"></div>
+
+            <div class="bg-[#d4af37] text-white p-2 text-center">
+                <h2 class="font-magic tracking-[0.2em] text-sm font-bold">Continental Magic Association</h2>
+            </div>
+
+            <div class="flex p-6 gap-6 relative z-10">
+                <div class="w-32">
+                    <div class="aspect-[3/4] border-2 border-[#d4af37] bg-white overflow-hidden shadow-inner">
+                        <img id="card-img" src="Picture/SOUSOU NO FRIEREN EP_ 19 _ Frieren Beyond….jpg"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[9px] text-center mt-2 font-magic text-[#b5952f] font-bold tracking-widest">CERTIFIED
+                        MAGE</p>
+                </div>
+
+                <div class="flex-1 space-y-3">
+                    <div class="border-b-2 border-[#d4af37] pb-1">
+                        <h1 id="display-name" class="font-magic text-2xl text-[#5c4a16] truncate">Frieren</h1>
+                        <p class="text-[10px] text-gray-500 uppercase font-bold tracking-tighter">Registered Mage Name
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <div>
+                            <p class="text-[9px] text-[#b5952f] font-bold uppercase">Born In</p>
+                            <p id="display-dob" class="text-gray-800 font-bold italic">-</p>
+                        </div>
+                        <div>
+                            <p class="text-[9px] text-[#b5952f] font-bold uppercase">Mana Grade</p>
+                            <p id="display-class" class="text-purple-700 font-extrabold italic">S-Class</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <p class="text-[9px] text-[#b5952f] font-bold uppercase">Specialty Magic</p>
+                        <p id="display-specialty" class="text-sm text-gray-700 italic leading-tight">"Zoltraak
+                            Visualization"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-dashed border-[#d4af37] p-2 bg-[#fdfaf0] flex justify-between items-center px-6">
+                <span class="text-[8px] font-magic text-[#b5952f]">Exp: Beyond Journey's End</span>
+                <div class="flex gap-1">
+                    <div class="w-2 h-2 rounded-full bg-[#d4af37]"></div>
+                    <div class="w-2 h-2 rounded-full bg-[#d4af37] opacity-50"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="glass-panel mt-10 p-8 rounded-3xl w-full max-w-2xl text-white">
+        <h3 class="font-magic text-2xl text-center mb-8 tracking-widest border-b border-white/20 pb-4">Mage Registry
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-5">
+                <div class="group">
+                    <label class="block text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Full
+                        Name</label>
+                    <input type="text" id="in-name" placeholder="E.g. Fern"
+                        class="w-full bg-white/10 border-b border-white/30 p-2 outline-none focus:border-amber-400 transition text-white placeholder:text-white/30">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Date of
+                        Birth</label>
+                    <input type="date" id="in-dob"
+                        class="w-full bg-white/10 border-b border-white/30 p-2 outline-none focus:border-amber-400 transition text-white">
+                </div>
+            </div>
+
+            <div class="space-y-5">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Mana
+                        Rank</label>
+                    <select id="in-class"
+                        class="w-full bg-white/10 border-b border-white/30 p-2 outline-none focus:border-amber-400 transition text-white [&>option]:text-black">
+                        <option value="Third Class Mage">Third Class Mage</option>
+                        <option value="Second Class Mage">Second Class Mage</option>
+                        <option value="First Class Mage">First Class Mage</option>
+                        <option value="S-Class (Legendary)">S-Class (Legendary)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Primary
+                        Spell</label>
+                    <input type="text" id="in-specialty" placeholder="E.g. Flower Magic"
+                        class="w-full bg-white/10 border-b border-white/30 p-2 outline-none focus:border-amber-400 transition text-white placeholder:text-white/30">
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8">
+            <label class="block text-xs font-bold uppercase tracking-widest text-amber-200 mb-3">Mage Portrait</label>
+            <input type="file" id="in-img"
+                class="block w-full text-sm text-white/60 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-bold file:bg-amber-400 file:text-black hover:file:bg-amber-300 transition cursor-pointer">
+        </div>
+
+        <button onclick="downloadLicense()"
+            class="w-full mt-10 bg-amber-500 hover:bg-amber-400 text-black font-bold py-4 rounded-xl shadow-lg transform active:scale-95 transition-all font-magic tracking-widest">
+            ✦ Manifest Magic License ✦
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
